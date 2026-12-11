@@ -2,7 +2,7 @@
 
 **23CS5PCAIN, B.M.S. College of Engineering**  
 Mahesh T R (1BM24CS158)  
-Guide: Nishmitha K
+Guide: Prof. Rashmi Paruti
 
 [Lab report PDF](./1BM24CS158_Mahesh_T_R_AI.pdf)
 
